@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vaibhav Prasad - 3D Portfolio</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Three.js -->
+    <script src="portfolio.js"></script>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="portfolio.css">
+</head>
+<body class="bg-gray-900">
+
+    <canvas id="bg-canvas"></canvas>
+
+    <div class="content-wrapper container mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- Header -->
+        <header class="py-8 flex justify-between items-center">
+            <h1 class="text-2xl font-bold text-amber-400">Vaibhav Prasad</h1>
+            <nav class="hidden md:flex space-x-8">
+                <a href="#engineering" class="text-gray-300 hover:text-amber-400 transition duration-300">Engineering</a>
+                <a href="#projects" class="text-gray-300 hover:text-amber-400 transition duration-300">Projects</a>
+                <a href="#skills" class="text-gray-300 hover:text-amber-400 transition duration-300">Skills</a>
+                <a href="#interests" class="text-gray-300 hover:text-amber-400 transition duration-300">Interests</a>
+            </nav>
+        </header>
+
+        <!-- Hero Section -->
+        <section class="text-center py-20">
+            <img src="https://placehold.co/150x150/2d3748/e0e0e0?text=VP" alt="Vaibhav Prasad"
+                 class="w-32 h-32 rounded-full mx-auto mb-6 border-4 border-amber-500">
+            <h2 class="text-4xl md:text-6xl font-extrabold text-white leading-tight">
+                From Blueprints to Blue Skies, <br>
+                Crafting the <span class="text-amber-400">Future of Flight</span>.
+            </h2>
+            <p class="mt-6 max-w-2xl mx-auto text-gray-300 text-lg">
+                Hello, I’m Vaibhav Prasad. This space is a reflection of my thoughts,
+                experiences, and perspectives on life. I believe in growth, self-improvement,
+                and constantly pushing beyond limitations.
+            </p>
+            <div class="mt-10 flex justify-center gap-4">
+                <a href="#" class="btn-aesthetic bg-amber-600 hover:bg-amber-500 text-white font-semibold py-3 px-8 rounded-lg">My Work</a>
+                <a href="#" class="btn-aesthetic bg-gray-700 hover:bg-gray-600 text-white font-semibold py-3 px-8 rounded-lg">Contact Me</a>
+            </div>
+        </section>
+
+        <!-- Engineering Section -->
+        <section id="engineering" class="py-20">
+            <div class="text-center mb-12">
+                <h3 class="text-3xl font-bold text-amber-400">Mechanical Engineering Expertise</h3>
+                <p class="text-gray-400">Core Technical Competencies</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="glass-card p-6 text-center">
+                    <h5 class="text-xl font-semibold text-white mb-2">Thermodynamics & Heat Transfer</h5>
+                    <p class="text-gray-400">Analysis of energy systems, thermal management, and heat exchanger design.</p>
+                </div>
+                <div class="glass-card p-6 text-center">
+                    <h5 class="text-xl font-semibold text-white mb-2">Solid Mechanics & FEA</h5>
+                    <p class="text-gray-400">Stress-strain analysis and structural simulation for component durability.</p>
+                </div>
+                <div class="glass-card p-6 text-center">
+                    <h5 class="text-xl font-semibold text-white mb-2">Manufacturing & Material Science</h5>
+                    <p class="text-gray-400">Expertise in CNC machining, additive manufacturing, and material selection.</p>
+                </div>
+                <div class="glass-card p-6 text-center">
+                    <h5 class="text-xl font-semibold text-white mb-2">Mechatronics & Control Systems</h5>
+                    <p class="text-gray-400">Integrating mechanical systems with electronics and intelligent controls.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section id="projects" class="py-20">
+            <div class="text-center mb-12">
+                <h3 class="text-3xl font-bold text-amber-400">Projects In Progress</h3>
+            </div>
+            <div class="space-y-12">
+                <div class="glass-card p-8">
+                    <h4 class="text-2xl font-bold text-white mb-2">VTOL Design | AeroVi Tech</h4>
+                    <p class="text-gray-300">Designing a Vertical Take-Off and Landing (VTOL) aircraft for urban air mobility.</p>
+                </div>
+                <div class="glass-card p-8">
+                    <h4 class="text-2xl font-bold text-white mb-2">Ramjet Engine</h4>
+                    <p class="text-gray-300">Internship project to design a ramjet engine, applying thermodynamics & aerospace concepts.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills -->
+        <section id="skills" class="py-20">
+            <div class="text-center mb-12">
+                <h3 class="text-3xl font-bold text-amber-400">My Skillset</h3>
+            </div>
+            <div class="space-y-8">
+                <div>
+                    <h4 class="text-xl font-semibold text-white mb-4 text-center">Design & Workspace</h4>
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
+                        <div class="glass-card p-4">CATIA</div>
+                        <div class="glass-card p-4">SolidWorks</div>
+                        <div class="glass-card p-4">Google Workspace</div>
+                        <div class="glass-card p-4">CAD Design</div>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-xl font-semibold text-white mb-4 text-center">Video & Image Editing</h4>
+                    <div class="grid grid-cols-2 md:grid-cols-5 gap-4 text-center">
+                        <div class="glass-card p-4">Filmora</div>
+                        <div class="glass-card p-4">Premiere Pro</div>
+                        <div class="glass-card p-4">After Effects</div>
+                        <div class="glass-card p-4">Canva</div>
+                        <div class="glass-card p-4">Adobe Firefly</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interests -->
+        <section id="interests" class="py-20">
+            <div class="text-center mb-12">
+                <h3 class="text-3xl font-bold text-amber-400">Other Interests</h3>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="glass-card p-6 text-center">
+                    <img src="https://placehold.co/100x100/1a202c/e0e0e0?text=Jogger" class="mx-auto mb-4 rounded-lg">
+                    <h5 class="text-xl font-semibold text-white mb-2">Jogging</h5>
+                    <p class="text-gray-400">Target: >1000 Kms by end of 2024.</p>
+                </div>
+                <div class="glass-card p-6 text-center">
+                    <img src="https://placehold.co/100x100/1a202c/e0e0e0?text=Connections" class="mx-auto mb-4 rounded-lg">
+                    <h5 class="text-xl font-semibold text-white mb-2">Connections</h5>
+                    <p class="text-gray-400">Networking with professionals across fields.</p>
+                </div>
+                <div class="glass-card p-6 text-center">
+                    <img src="https://placehold.co/100x100/1a202c/e0e0e0?text=Swimming" class="mx-auto mb-4 rounded-lg">
+                    <h5 class="text-xl font-semibold text-white mb-2">Swimming</h5>
+                    <p class="text-gray-400">A refreshing way to stay active.</p>
+                </div>
+                <div class="glass-card p-6 text-center">
+                    <img src="https://placehold.co/100x100/1a202c/e0e0e0?text=Karate" class="mx-auto mb-4 rounded-lg">
+                    <h5 class="text-xl font-semibold text-white mb-2">Karate</h5>
+                    <p class="text-gray-400">Discipline, focus, and self-defense.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="text-center py-8 mt-20 border-t border-gray-800">
+            <p class="text-gray-400">&copy; 2024 Vaibhav Prasad. All Rights Reserved.</p>
+            <div class="flex justify-center space-x-6 mt-4">
+                <a href="#" class="text-gray-400 hover:text-amber-400 transition duration-300">LinkedIn</a>
+                <a href="#" class="text-gray-400 hover:text-amber-400 transition duration-300">GitHub</a>
+                <a href="#" class="text-gray-400 hover:text-amber-400 transition duration-300">Instagram</a>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Shaders -->
+    <script id="vertexShader" type="x-shader/x-vertex"></script>
+    <script id="fragmentShader" type="x-shader/x-fragment"></script>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
